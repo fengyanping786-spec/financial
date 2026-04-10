@@ -1,0 +1,1292 @@
+[
+  {
+    "code": "1001",
+    "name": "现金",
+    "type": "资产",
+    "balance_direction": "借",
+    "level": 1,
+    "parent_code": null,
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "100101",
+    "name": "库存现金",
+    "type": "资产",
+    "balance_direction": "借",
+    "level": 2,
+    "parent_code": "1001",
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "100102",
+    "name": "在途现金",
+    "type": "资产",
+    "balance_direction": "借",
+    "level": 2,
+    "parent_code": "1001",
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "1002",
+    "name": "银行存款",
+    "type": "资产",
+    "balance_direction": "借",
+    "level": 1,
+    "parent_code": null,
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "100201",
+    "name": "银行存款",
+    "type": "资产",
+    "balance_direction": "借",
+    "level": 2,
+    "parent_code": "1002",
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "100202",
+    "name": "信用卡存款",
+    "type": "资产",
+    "balance_direction": "借",
+    "level": 2,
+    "parent_code": "1002",
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "100203",
+    "name": "信用证保证金存款",
+    "type": "资产",
+    "balance_direction": "借",
+    "level": 2,
+    "parent_code": "1002",
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "1003",
+    "name": "其他货币资金",
+    "type": "资产",
+    "balance_direction": "借",
+    "level": 1,
+    "parent_code": null,
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "1101",
+    "name": "短期投资",
+    "type": "资产",
+    "balance_direction": "借",
+    "level": 1,
+    "parent_code": null,
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "110101",
+    "name": "股票",
+    "type": "资产",
+    "balance_direction": "借",
+    "level": 2,
+    "parent_code": "1101",
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "110102",
+    "name": "债券",
+    "type": "资产",
+    "balance_direction": "借",
+    "level": 2,
+    "parent_code": "1101",
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "110103",
+    "name": "基金",
+    "type": "资产",
+    "balance_direction": "借",
+    "level": 2,
+    "parent_code": "1101",
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "1111",
+    "name": "应收票据",
+    "type": "资产",
+    "balance_direction": "借",
+    "level": 1,
+    "parent_code": null,
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "111101",
+    "name": "银行承兑汇票",
+    "type": "资产",
+    "balance_direction": "借",
+    "level": 2,
+    "parent_code": "1111",
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "111102",
+    "name": "商业承兑汇票",
+    "type": "资产",
+    "balance_direction": "借",
+    "level": 2,
+    "parent_code": "1111",
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "1121",
+    "name": "应收账款",
+    "type": "资产",
+    "balance_direction": "借",
+    "level": 1,
+    "parent_code": null,
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "112101",
+    "name": "应收账款",
+    "type": "资产",
+    "balance_direction": "借",
+    "level": 2,
+    "parent_code": "1121",
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "112102",
+    "name": "应收利息",
+    "type": "资产",
+    "balance_direction": "借",
+    "level": 2,
+    "parent_code": "1121",
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "112103",
+    "name": "应收股利",
+    "type": "资产",
+    "balance_direction": "借",
+    "level": 2,
+    "parent_code": "1121",
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "1131",
+    "name": "预付账款",
+    "type": "资产",
+    "balance_direction": "借",
+    "level": 1,
+    "parent_code": null,
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "113101",
+    "name": "预付账款",
+    "type": "资产",
+    "balance_direction": "借",
+    "level": 2,
+    "parent_code": "1131",
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "1141",
+    "name": "其他应收款",
+    "type": "资产",
+    "balance_direction": "借",
+    "level": 1,
+    "parent_code": null,
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "114101",
+    "name": "其他应收款",
+    "type": "资产",
+    "balance_direction": "借",
+    "level": 2,
+    "parent_code": "1141",
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "114102",
+    "name": "应收赔偿款",
+    "type": "资产",
+    "balance_direction": "借",
+    "level": 2,
+    "parent_code": "1141",
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "114103",
+    "name": "应收暂付款",
+    "type": "资产",
+    "balance_direction": "借",
+    "level": 2,
+    "parent_code": "1141",
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "1151",
+    "name": "存货",
+    "type": "资产",
+    "balance_direction": "借",
+    "level": 1,
+    "parent_code": null,
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "115101",
+    "name": "原材料",
+    "type": "资产",
+    "balance_direction": "借",
+    "level": 2,
+    "parent_code": "1151",
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "115102",
+    "name": "在途物资",
+    "type": "资产",
+    "balance_direction": "借",
+    "level": 2,
+    "parent_code": "1151",
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "115103",
+    "name": "材料采购",
+    "type": "资产",
+    "balance_direction": "借",
+    "level": 2,
+    "parent_code": "1151",
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "115104",
+    "name": "周转材料",
+    "type": "资产",
+    "balance_direction": "借",
+    "level": 2,
+    "parent_code": "1151",
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "115105",
+    "name": "库存商品",
+    "type": "资产",
+    "balance_direction": "借",
+    "level": 2,
+    "parent_code": "1151",
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "115106",
+    "name": "委托加工物资",
+    "type": "资产",
+    "balance_direction": "借",
+    "level": 2,
+    "parent_code": "1151",
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "115107",
+    "name": "消耗性生物资产",
+    "type": "资产",
+    "balance_direction": "借",
+    "level": 2,
+    "parent_code": "1151",
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "1301",
+    "name": "待摊费用",
+    "type": "资产",
+    "balance_direction": "借",
+    "level": 1,
+    "parent_code": null,
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "1401",
+    "name": "一年内到期的长期投资",
+    "type": "资产",
+    "balance_direction": "借",
+    "level": 1,
+    "parent_code": null,
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "1501",
+    "name": "长期股权投资",
+    "type": "资产",
+    "balance_direction": "借",
+    "level": 1,
+    "parent_code": null,
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "1503",
+    "name": "长期债权投资",
+    "type": "资产",
+    "balance_direction": "借",
+    "level": 1,
+    "parent_code": null,
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "1504",
+    "name": "其他长期投资",
+    "type": "资产",
+    "balance_direction": "借",
+    "level": 1,
+    "parent_code": null,
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "1505",
+    "name": "在建工程",
+    "type": "资产",
+    "balance_direction": "借",
+    "level": 1,
+    "parent_code": null,
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "1506",
+    "name": "文物资源",
+    "type": "资产",
+    "balance_direction": "借",
+    "level": 1,
+    "parent_code": null,
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "1511",
+    "name": "固定资产",
+    "type": "资产",
+    "balance_direction": "借",
+    "level": 1,
+    "parent_code": null,
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "151101",
+    "name": "房屋及建筑物",
+    "type": "资产",
+    "balance_direction": "借",
+    "level": 2,
+    "parent_code": "1511",
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "151102",
+    "name": "机器设备",
+    "type": "资产",
+    "balance_direction": "借",
+    "level": 2,
+    "parent_code": "1511",
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "151103",
+    "name": "运输设备",
+    "type": "资产",
+    "balance_direction": "借",
+    "level": 2,
+    "parent_code": "1511",
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "151104",
+    "name": "办公设备",
+    "type": "资产",
+    "balance_direction": "借",
+    "level": 2,
+    "parent_code": "1511",
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "151105",
+    "name": "累计折旧",
+    "type": "资产",
+    "balance_direction": "借",
+    "level": 2,
+    "parent_code": "1511",
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "151106",
+    "name": "固定资产减值准备",
+    "type": "资产",
+    "balance_direction": "借",
+    "level": 2,
+    "parent_code": "1511",
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "1521",
+    "name": "无形资产",
+    "type": "资产",
+    "balance_direction": "借",
+    "level": 1,
+    "parent_code": null,
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "152101",
+    "name": "专利权",
+    "type": "资产",
+    "balance_direction": "借",
+    "level": 2,
+    "parent_code": "1521",
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "152102",
+    "name": "商标权",
+    "type": "资产",
+    "balance_direction": "借",
+    "level": 2,
+    "parent_code": "1521",
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "152103",
+    "name": "著作权",
+    "type": "资产",
+    "balance_direction": "借",
+    "level": 2,
+    "parent_code": "1521",
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "152104",
+    "name": "土地使用权",
+    "type": "资产",
+    "balance_direction": "借",
+    "level": 2,
+    "parent_code": "1521",
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "152105",
+    "name": "累计摊销",
+    "type": "资产",
+    "balance_direction": "借",
+    "level": 2,
+    "parent_code": "1521",
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "152106",
+    "name": "无形资产减值准备",
+    "type": "资产",
+    "balance_direction": "借",
+    "level": 2,
+    "parent_code": "1521",
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "1701",
+    "name": "长期待摊费用",
+    "type": "资产",
+    "balance_direction": "借",
+    "level": 1,
+    "parent_code": null,
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "1801",
+    "name": "受托代理资产",
+    "type": "资产",
+    "balance_direction": "借",
+    "level": 1,
+    "parent_code": null,
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "2101",
+    "name": "短期借款",
+    "type": "负债",
+    "balance_direction": "贷",
+    "level": 1,
+    "parent_code": null,
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "2201",
+    "name": "应付票据",
+    "type": "负债",
+    "balance_direction": "贷",
+    "level": 1,
+    "parent_code": null,
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "2202",
+    "name": "应付账款",
+    "type": "负债",
+    "balance_direction": "贷",
+    "level": 1,
+    "parent_code": null,
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "220201",
+    "name": "应付票据",
+    "type": "负债",
+    "balance_direction": "贷",
+    "level": 2,
+    "parent_code": "2201",
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "220202",
+    "name": "应付账款",
+    "type": "负债",
+    "balance_direction": "贷",
+    "level": 2,
+    "parent_code": "2202",
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "2203",
+    "name": "预收账款",
+    "type": "负债",
+    "balance_direction": "贷",
+    "level": 1,
+    "parent_code": null,
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "220301",
+    "name": "预收账款",
+    "type": "负债",
+    "balance_direction": "贷",
+    "level": 2,
+    "parent_code": "2203",
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "2204",
+    "name": "应付职工薪酬",
+    "type": "负债",
+    "balance_direction": "贷",
+    "level": 1,
+    "parent_code": null,
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "220401",
+    "name": "应付工资",
+    "type": "负债",
+    "balance_direction": "贷",
+    "level": 2,
+    "parent_code": "2204",
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "220402",
+    "name": "应付社会保险费",
+    "type": "负债",
+    "balance_direction": "贷",
+    "level": 2,
+    "parent_code": "2204",
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "220403",
+    "name": "应付住房公积金",
+    "type": "负债",
+    "balance_direction": "贷",
+    "level": 2,
+    "parent_code": "2204",
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "2206",
+    "name": "应交税费",
+    "type": "负债",
+    "balance_direction": "贷",
+    "level": 1,
+    "parent_code": null,
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "220601",
+    "name": "应交增值税",
+    "type": "负债",
+    "balance_direction": "贷",
+    "level": 2,
+    "parent_code": "2206",
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "220602",
+    "name": "应交所得税",
+    "type": "负债",
+    "balance_direction": "贷",
+    "level": 2,
+    "parent_code": "2206",
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "220603",
+    "name": "应交城建税",
+    "type": "负债",
+    "balance_direction": "贷",
+    "level": 2,
+    "parent_code": "2206",
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "220604",
+    "name": "应交教育费附加",
+    "type": "负债",
+    "balance_direction": "贷",
+    "level": 2,
+    "parent_code": "2206",
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "2209",
+    "name": "其他应付款",
+    "type": "负债",
+    "balance_direction": "贷",
+    "level": 1,
+    "parent_code": null,
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "220901",
+    "name": "其他应付款",
+    "type": "负债",
+    "balance_direction": "贷",
+    "level": 2,
+    "parent_code": "2209",
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "220902",
+    "name": "应付暂收款",
+    "type": "负债",
+    "balance_direction": "贷",
+    "level": 2,
+    "parent_code": "2209",
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "2301",
+    "name": "预提费用",
+    "type": "负债",
+    "balance_direction": "贷",
+    "level": 1,
+    "parent_code": null,
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "2501",
+    "name": "长期借款",
+    "type": "负债",
+    "balance_direction": "贷",
+    "level": 1,
+    "parent_code": null,
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "250101",
+    "name": "长期借款",
+    "type": "负债",
+    "balance_direction": "贷",
+    "level": 2,
+    "parent_code": "2501",
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "2502",
+    "name": "长期应付款",
+    "type": "负债",
+    "balance_direction": "贷",
+    "level": 1,
+    "parent_code": null,
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "250201",
+    "name": "长期应付款",
+    "type": "负债",
+    "balance_direction": "贷",
+    "level": 2,
+    "parent_code": "2502",
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "2503",
+    "name": "预计负债",
+    "type": "负债",
+    "balance_direction": "贷",
+    "level": 1,
+    "parent_code": null,
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "2601",
+    "name": "受托代理负债",
+    "type": "负债",
+    "balance_direction": "贷",
+    "level": 1,
+    "parent_code": null,
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "3101",
+    "name": "非限定性净资产",
+    "type": "权益",
+    "balance_direction": "贷",
+    "level": 1,
+    "parent_code": null,
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "3102",
+    "name": "限定性净资产",
+    "type": "权益",
+    "balance_direction": "贷",
+    "level": 1,
+    "parent_code": null,
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "3201",
+    "name": "以前年度净资产调整",
+    "type": "权益",
+    "balance_direction": "贷",
+    "level": 1,
+    "parent_code": null,
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "4101",
+    "name": "捐赠收入",
+    "type": "损益",
+    "balance_direction": "贷",
+    "level": 1,
+    "parent_code": null,
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "410101",
+    "name": "捐赠收入-限定性",
+    "type": "损益",
+    "balance_direction": "贷",
+    "level": 2,
+    "parent_code": "4101",
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "410102",
+    "name": "捐赠收入-非限定性",
+    "type": "损益",
+    "balance_direction": "贷",
+    "level": 2,
+    "parent_code": "4101",
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "4201",
+    "name": "会费收入",
+    "type": "损益",
+    "balance_direction": "贷",
+    "level": 1,
+    "parent_code": null,
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "420101",
+    "name": "会费收入-限定性",
+    "type": "损益",
+    "balance_direction": "贷",
+    "level": 2,
+    "parent_code": "4201",
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "420102",
+    "name": "会费收入-非限定性",
+    "type": "损益",
+    "balance_direction": "贷",
+    "level": 2,
+    "parent_code": "4201",
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "4301",
+    "name": "提供服务收入",
+    "type": "损益",
+    "balance_direction": "贷",
+    "level": 1,
+    "parent_code": null,
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "430101",
+    "name": "提供服务收入",
+    "type": "损益",
+    "balance_direction": "贷",
+    "level": 2,
+    "parent_code": "4301",
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "4401",
+    "name": "政府补助收入",
+    "type": "损益",
+    "balance_direction": "贷",
+    "level": 1,
+    "parent_code": null,
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "440101",
+    "name": "政府补助收入-限定性",
+    "type": "损益",
+    "balance_direction": "贷",
+    "level": 2,
+    "parent_code": "4401",
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "440102",
+    "name": "政府补助收入-非限定性",
+    "type": "损益",
+    "balance_direction": "贷",
+    "level": 2,
+    "parent_code": "4401",
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "4501",
+    "name": "商品销售收入",
+    "type": "损益",
+    "balance_direction": "贷",
+    "level": 1,
+    "parent_code": null,
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "450101",
+    "name": "商品销售收入",
+    "type": "损益",
+    "balance_direction": "贷",
+    "level": 2,
+    "parent_code": "4501",
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "4601",
+    "name": "投资收益",
+    "type": "损益",
+    "balance_direction": "贷",
+    "level": 1,
+    "parent_code": null,
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "460101",
+    "name": "投资收益",
+    "type": "损益",
+    "balance_direction": "贷",
+    "level": 2,
+    "parent_code": "4601",
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "4701",
+    "name": "总部拨款收入",
+    "type": "损益",
+    "balance_direction": "贷",
+    "level": 1,
+    "parent_code": null,
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "470101",
+    "name": "总部拨款收入-限定性",
+    "type": "损益",
+    "balance_direction": "贷",
+    "level": 2,
+    "parent_code": "4701",
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "470102",
+    "name": "总部拨款收入-非限定性",
+    "type": "损益",
+    "balance_direction": "贷",
+    "level": 2,
+    "parent_code": "4701",
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "4901",
+    "name": "其他收入",
+    "type": "损益",
+    "balance_direction": "贷",
+    "level": 1,
+    "parent_code": null,
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "490101",
+    "name": "其他收入",
+    "type": "损益",
+    "balance_direction": "贷",
+    "level": 2,
+    "parent_code": "4901",
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "5101",
+    "name": "业务活动成本",
+    "type": "损益",
+    "balance_direction": "贷",
+    "level": 1,
+    "parent_code": null,
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "510101",
+    "name": "业务活动成本",
+    "type": "损益",
+    "balance_direction": "贷",
+    "level": 2,
+    "parent_code": "5101",
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "5201",
+    "name": "税金及附加",
+    "type": "损益",
+    "balance_direction": "贷",
+    "level": 1,
+    "parent_code": null,
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "520101",
+    "name": "税金及附加",
+    "type": "损益",
+    "balance_direction": "贷",
+    "level": 2,
+    "parent_code": "5201",
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "5301",
+    "name": "管理费用",
+    "type": "损益",
+    "balance_direction": "贷",
+    "level": 1,
+    "parent_code": null,
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "530101",
+    "name": "工资",
+    "type": "损益",
+    "balance_direction": "贷",
+    "level": 2,
+    "parent_code": "5301",
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "530102",
+    "name": "社会保险费",
+    "type": "损益",
+    "balance_direction": "贷",
+    "level": 2,
+    "parent_code": "5301",
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "530103",
+    "name": "住房公积金",
+    "type": "损益",
+    "balance_direction": "贷",
+    "level": 2,
+    "parent_code": "5301",
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "530104",
+    "name": "办公费",
+    "type": "损益",
+    "balance_direction": "贷",
+    "level": 2,
+    "parent_code": "5301",
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "530105",
+    "name": "差旅费",
+    "type": "损益",
+    "balance_direction": "贷",
+    "level": 2,
+    "parent_code": "5301",
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "530106",
+    "name": "折旧费",
+    "type": "损益",
+    "balance_direction": "贷",
+    "level": 2,
+    "parent_code": "5301",
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "530107",
+    "name": "摊销费",
+    "type": "损益",
+    "balance_direction": "贷",
+    "level": 2,
+    "parent_code": "5301",
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "530108",
+    "name": "维修费",
+    "type": "损益",
+    "balance_direction": "贷",
+    "level": 2,
+    "parent_code": "5301",
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "530109",
+    "name": "业务招待费",
+    "type": "损益",
+    "balance_direction": "贷",
+    "level": 2,
+    "parent_code": "5301",
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "5401",
+    "name": "筹资费用",
+    "type": "损益",
+    "balance_direction": "贷",
+    "level": 1,
+    "parent_code": null,
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "540101",
+    "name": "筹资费用",
+    "type": "损益",
+    "balance_direction": "贷",
+    "level": 2,
+    "parent_code": "5401",
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "5501",
+    "name": "资产减值损失",
+    "type": "损益",
+    "balance_direction": "贷",
+    "level": 1,
+    "parent_code": null,
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "550101",
+    "name": "资产减值损失",
+    "type": "损益",
+    "balance_direction": "贷",
+    "level": 2,
+    "parent_code": "5501",
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "5601",
+    "name": "所得税费用",
+    "type": "损益",
+    "balance_direction": "贷",
+    "level": 1,
+    "parent_code": null,
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "560101",
+    "name": "所得税费用",
+    "type": "损益",
+    "balance_direction": "贷",
+    "level": 2,
+    "parent_code": "5601",
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "5901",
+    "name": "其他费用",
+    "type": "损益",
+    "balance_direction": "贷",
+    "level": 1,
+    "parent_code": null,
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "590101",
+    "name": "其他费用",
+    "type": "损益",
+    "balance_direction": "贷",
+    "level": 2,
+    "parent_code": "5901",
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "590102",
+    "name": "固定资产处置净损失",
+    "type": "损益",
+    "balance_direction": "贷",
+    "level": 2,
+    "parent_code": "5901",
+    "system_default": 1,
+    "status": 1
+  },
+  {
+    "code": "590103",
+    "name": "无形资产处置净损失",
+    "type": "损益",
+    "balance_direction": "贷",
+    "level": 2,
+    "parent_code": "5901",
+    "system_default": 1,
+    "status": 1
+  }
+]

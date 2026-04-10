@@ -1,0 +1,266 @@
+[
+  {
+    "title": "流动资产：",
+    "lineNum": -1,
+    "isClassified": 1,
+    "isBolder": 1,
+    "level": 1,
+    "type": "资产"
+  },
+  {
+    "title": "货币资金",
+    "lineNum": 1,
+    "isClassified": 0,
+    "isBolder": 0,
+    "level": 2,
+    "type": "资产"
+  },
+  {
+    "title": "短期投资",
+    "lineNum": 2,
+    "isClassified": 0,
+    "isBolder": 0,
+    "level": 2,
+    "type": "资产"
+  },
+  {
+    "title": "应收款项",
+    "lineNum": 3,
+    "isClassified": 0,
+    "isBolder": 0,
+    "level": 2,
+    "type": "资产"
+  },
+  {
+    "title": "预付账款",
+    "lineNum": 4,
+    "isClassified": 0,
+    "isBolder": 0,
+    "level": 2,
+    "type": "资产"
+  },
+  {
+    "title": "存货",
+    "lineNum": 8,
+    "isClassified": 0,
+    "isBolder": 0,
+    "level": 2,
+    "type": "资产"
+  },
+  {
+    "title": "待摊费用",
+    "lineNum": 9,
+    "isClassified": 0,
+    "isBolder": 0,
+    "level": 2,
+    "type": "资产"
+  },
+  {
+    "title": "一年内到期的长期投资",
+    "lineNum": 15,
+    "isClassified": 0,
+    "isBolder": 0,
+    "level": 2,
+    "type": "资产"
+  },
+  {
+    "title": "其他流动资产",
+    "lineNum": 18,
+    "isClassified": 0,
+    "isBolder": 0,
+    "level": 2,
+    "type": "资产"
+  },
+  {
+    "title": "流动资产合计",
+    "lineNum": 20,
+    "isClassified": 0,
+    "isBolder": 0,
+    "level": 2,
+    "type": "资产"
+  },
+  {
+    "title": "非流动资产：",
+    "lineNum": -1,
+    "isClassified": 1,
+    "isBolder": 1,
+    "level": 1,
+    "type": "资产"
+  },
+  {
+    "title": "长期投资：",
+    "lineNum": -1,
+    "isClassified": 1,
+    "isBolder": 1,
+    "level": 1,
+    "type": "资产"
+  },
+  {
+    "title": "长期股权投资",
+    "lineNum": 21,
+    "isClassified": 0,
+    "isBolder": 0,
+    "level": 2,
+    "type": "资产"
+  },
+  {
+    "title": "长期债权投资",
+    "lineNum": 24,
+    "isClassified": 0,
+    "isBolder": 0,
+    "level": 2,
+    "type": "资产"
+  },
+  {
+    "title": "其他长期投资",
+    "lineNum": 27,
+    "isClassified": 0,
+    "isBolder": 0,
+    "level": 2,
+    "type": "资产"
+  },
+  {
+    "title": "长期投资合计",
+    "lineNum": 30,
+    "isClassified": 0,
+    "isBolder": 0,
+    "level": 2,
+    "type": "资产"
+  },
+  {
+    "title": "固定资产：",
+    "lineNum": -1,
+    "isClassified": 1,
+    "isBolder": 1,
+    "level": 1,
+    "type": "资产"
+  },
+  {
+    "title": "固定资产原价",
+    "lineNum": 31,
+    "isClassified": 0,
+    "isBolder": 0,
+    "level": 2,
+    "type": "资产"
+  },
+  {
+    "title": "减：累计折旧",
+    "lineNum": 32,
+    "isClassified": 0,
+    "isBolder": 0,
+    "level": 2,
+    "type": "资产"
+  },
+  {
+    "title": "固定资产净值",
+    "lineNum": 33,
+    "isClassified": 0,
+    "isBolder": 0,
+    "level": 2,
+    "type": "资产"
+  },
+  {
+    "title": "在建工程",
+    "lineNum": 34,
+    "isClassified": 0,
+    "isBolder": 0,
+    "level": 2,
+    "type": "资产"
+  },
+  {
+    "title": "固定资产清理",
+    "lineNum": 38,
+    "isClassified": 0,
+    "isBolder": 0,
+    "level": 2,
+    "type": "资产"
+  },
+  {
+    "title": "固定资产合计",
+    "lineNum": 39,
+    "isClassified": 0,
+    "isBolder": 0,
+    "level": 2,
+    "type": "资产"
+  },
+  {
+    "title": "文物资源",
+    "lineNum": 40,
+    "isClassified": 0,
+    "isBolder": 0,
+    "level": 2,
+    "type": "资产"
+  },
+  {
+    "title": "无形资产：",
+    "lineNum": -1,
+    "isClassified": 1,
+    "isBolder": 1,
+    "level": 1,
+    "type": "资产"
+  },
+  {
+    "title": "无形资产原价",
+    "lineNum": 41,
+    "isClassified": 0,
+    "isBolder": 0,
+    "level": 2,
+    "type": "资产"
+  },
+  {
+    "title": "减：累计摊销",
+    "lineNum": 42,
+    "isClassified": 0,
+    "isBolder": 0,
+    "level": 2,
+    "type": "资产"
+  },
+  {
+    "title": "无形资产净值",
+    "lineNum": 43,
+    "isClassified": 0,
+    "isBolder": 0,
+    "level": 2,
+    "type": "资产"
+  },
+  {
+    "title": "长期待摊费用",
+    "lineNum": 44,
+    "isClassified": 0,
+    "isBolder": 0,
+    "level": 2,
+    "type": "资产"
+  },
+  {
+    "title": "非流动资产合计",
+    "lineNum": 50,
+    "isClassified": 0,
+    "isBolder": 0,
+    "level": 2,
+    "type": "资产"
+  },
+  {
+    "title": "受托代理资产：",
+    "lineNum": -1,
+    "isClassified": 1,
+    "isBolder": 1,
+    "level": 1,
+    "type": "资产"
+  },
+  {
+    "title": "受托代理资产",
+    "lineNum": 51,
+    "isClassified": 0,
+    "isBolder": 0,
+    "level": 2,
+    "type": "资产"
+  },
+  {
+    "title": "资产总计",
+    "lineNum": 60,
+    "isClassified": 1,
+    "isBolder": 1,
+    "level": 1,
+    "type": "资产"
+  }
+]

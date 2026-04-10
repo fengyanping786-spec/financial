@@ -1,0 +1,15 @@
+.gradle
+!gradle/wrapper/gradle-wrapper.jar
+
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+out
+build
+
+docker/redis
+docker/mysql/data
+docker/nginx/logs
+docker/logs

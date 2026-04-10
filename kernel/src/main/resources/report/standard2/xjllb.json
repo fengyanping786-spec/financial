@@ -1,0 +1,298 @@
+[
+  {
+    "title": "一、业务活动产生的现金流量：",
+    "lineNum": -1,
+    "isClassified": 1,
+    "isBolder": 1,
+    "level": 1,
+    "type": "汇率"
+  },
+  {
+    "title": "接受捐赠收到的现金",
+    "lineNum": 1,
+    "isClassified": 0,
+    "isBolder": 0,
+    "level": 2,
+    "type": "业务活动"
+  },
+  {
+    "title": "收取会费收到的现金",
+    "lineNum": 2,
+    "isClassified": 0,
+    "isBolder": 0,
+    "level": 2,
+    "type": "业务活动"
+  },
+  {
+    "title": "提供服务收到的现金",
+    "lineNum": 3,
+    "isClassified": 0,
+    "isBolder": 0,
+    "level": 2,
+    "type": "业务活动"
+  },
+  {
+    "title": "销售商品收到的现金",
+    "lineNum": 4,
+    "isClassified": 0,
+    "isBolder": 0,
+    "level": 2,
+    "type": "业务活动"
+  },
+  {
+    "title": "政府补助收到的现金",
+    "lineNum": 5,
+    "isClassified": 0,
+    "isBolder": 0,
+    "level": 2,
+    "type": "业务活动"
+  },
+  {
+    "title": "收到的其他与业务活动有关的现金",
+    "lineNum": 8,
+    "isClassified": 0,
+    "isBolder": 0,
+    "level": 2,
+    "type": "业务活动"
+  },
+  {
+    "title": "现金流入小计",
+    "lineNum": 13,
+    "isClassified": 1,
+    "isBolder": 1,
+    "level": 1,
+    "type": "业务活动"
+  },
+  {
+    "title": "提供捐赠或者资助支付的现金",
+    "lineNum": 14,
+    "isClassified": 0,
+    "isBolder": 0,
+    "level": 2,
+    "type": "业务活动"
+  },
+  {
+    "title": "支付给员工以及为员工支付的现金",
+    "lineNum": 15,
+    "isClassified": 0,
+    "isBolder": 0,
+    "level": 2,
+    "type": "业务活动"
+  },
+  {
+    "title": "购买商品、接受服务支付的现金",
+    "lineNum": 16,
+    "isClassified": 0,
+    "isBolder": 0,
+    "level": 2,
+    "type": "业务活动"
+  },
+  {
+    "title": "各项税费支付的现金",
+    "lineNum": 17,
+    "isClassified": 0,
+    "isBolder": 0,
+    "level": 2,
+    "type": "业务活动"
+  },
+  {
+    "title": "支付的其他与业务活动有关的现金",
+    "lineNum": 19,
+    "isClassified": 0,
+    "isBolder": 0,
+    "level": 2,
+    "type": "业务活动"
+  },
+  {
+    "title": "现金流出小计",
+    "lineNum": 23,
+    "isClassified": 1,
+    "isBolder": 1,
+    "level": 1,
+    "type": "业务活动"
+  },
+  {
+    "title": "业务活动产生的现金流量净额",
+    "lineNum": 24,
+    "isClassified": 1,
+    "isBolder": 1,
+    "level": 1,
+    "type": "业务活动"
+  },
+  {
+    "title": "二、投资活动产生的现金流量：",
+    "lineNum": -1,
+    "isClassified": 1,
+    "isBolder": 1,
+    "level": 1,
+    "type": "汇率"
+  },
+  {
+    "title": "收回投资所收到的现金",
+    "lineNum": 25,
+    "isClassified": 0,
+    "isBolder": 0,
+    "level": 2,
+    "type": "投资活动"
+  },
+  {
+    "title": "取得投资收益所收到的现金",
+    "lineNum": 26,
+    "isClassified": 0,
+    "isBolder": 0,
+    "level": 2,
+    "type": "投资活动"
+  },
+  {
+    "title": "处置固定资产、无形资产和其他非流动资产所收回的现金",
+    "lineNum": 27,
+    "isClassified": 0,
+    "isBolder": 0,
+    "level": 2,
+    "type": "投资活动"
+  },
+  {
+    "title": "收到的其他与投资活动有关的现金",
+    "lineNum": 30,
+    "isClassified": 0,
+    "isBolder": 0,
+    "level": 2,
+    "type": "投资活动"
+  },
+  {
+    "title": "现金流入小计",
+    "lineNum": 34,
+    "isClassified": 1,
+    "isBolder": 1,
+    "level": 1,
+    "type": "投资活动"
+  },
+  {
+    "title": "购建固定资产、无形资产和其他非流动资产所支付的现金",
+    "lineNum": 35,
+    "isClassified": 0,
+    "isBolder": 0,
+    "level": 2,
+    "type": "投资活动"
+  },
+  {
+    "title": "对外投资所支付的现金",
+    "lineNum": 36,
+    "isClassified": 0,
+    "isBolder": 0,
+    "level": 2,
+    "type": "投资活动"
+  },
+  {
+    "title": "支付的其他与投资活动有关的现金",
+    "lineNum": 39,
+    "isClassified": 0,
+    "isBolder": 0,
+    "level": 2,
+    "type": "投资活动"
+  },
+  {
+    "title": "现金流出小计",
+    "lineNum": 43,
+    "isClassified": 1,
+    "isBolder": 1,
+    "level": 1,
+    "type": "投资活动"
+  },
+  {
+    "title": "投资活动产生的现金流量净额",
+    "lineNum": 44,
+    "isClassified": 1,
+    "isBolder": 1,
+    "level": 1,
+    "type": "投资活动"
+  },
+  {
+    "title": "三、筹资活动产生的现金流量：",
+    "lineNum": -1,
+    "isClassified": 1,
+    "isBolder": 1,
+    "level": 1,
+    "type": "汇率"
+  },
+  {
+    "title": "借款所收到的现金",
+    "lineNum": 45,
+    "isClassified": 0,
+    "isBolder": 0,
+    "level": 2,
+    "type": "筹资活动"
+  },
+  {
+    "title": "收到的其他与筹资活动有关的现金",
+    "lineNum": 48,
+    "isClassified": 0,
+    "isBolder": 0,
+    "level": 2,
+    "type": "筹资活动"
+  },
+  {
+    "title": "现金流入小计",
+    "lineNum": 50,
+    "isClassified": 1,
+    "isBolder": 1,
+    "level": 1,
+    "type": "筹资活动"
+  },
+  {
+    "title": "偿还借款所支付的现金",
+    "lineNum": 51,
+    "isClassified": 0,
+    "isBolder": 0,
+    "level": 2,
+    "type": "筹资活动"
+  },
+  {
+    "title": "偿付利息所支付的现金",
+    "lineNum": 52,
+    "isClassified": 0,
+    "isBolder": 0,
+    "level": 2,
+    "type": "筹资活动"
+  },
+  {
+    "title": "支付的其他与筹资活动有关的现金",
+    "lineNum": 55,
+    "isClassified": 0,
+    "isBolder": 0,
+    "level": 2,
+    "type": "筹资活动"
+  },
+  {
+    "title": "现金流出小计",
+    "lineNum": 58,
+    "isClassified": 1,
+    "isBolder": 1,
+    "level": 1,
+    "type": "筹资活动"
+  },
+  {
+    "title": "筹资活动产生的现金流量净额",
+    "lineNum": 59,
+    "isClassified": 1,
+    "isBolder": 1,
+    "level": 1,
+    "type": "筹资活动"
+  },
+  {
+    "title": "四、汇率变动对现金的影响额",
+    "lineNum": 60,
+    "isClassified": 1,
+    "isBolder": 1,
+    "level": 1,
+    "type": "汇率"
+  },
+  {
+    "title": "五、现金及现金等价物净增加额",
+    "lineNum": 61,
+    "isClassified": 0,
+    "isBolder": 0,
+    "level": 2,
+    "type": "汇率"
+  }
+]

@@ -1,0 +1,186 @@
+[
+  {
+    "title": "一、收入",
+    "lineNum": -1,
+    "isClassified": 1,
+    "isBolder": 1,
+    "level": 1,
+    "type": "净资产"
+  },
+  {
+    "title": "捐赠收入",
+    "lineNum": 1,
+    "isClassified": 0,
+    "isBolder": 0,
+    "level": 2,
+    "type": "收入"
+  },
+  {
+    "title": "会费收入",
+    "lineNum": 2,
+    "isClassified": 0,
+    "isBolder": 0,
+    "level": 2,
+    "type": "收入"
+  },
+  {
+    "title": "提供服务收入",
+    "lineNum": 3,
+    "isClassified": 0,
+    "isBolder": 0,
+    "level": 2,
+    "type": "收入"
+  },
+  {
+    "title": "政府补助收入",
+    "lineNum": 4,
+    "isClassified": 0,
+    "isBolder": 0,
+    "level": 2,
+    "type": "收入"
+  },
+  {
+    "title": "商品销售收入",
+    "lineNum": 5,
+    "isClassified": 0,
+    "isBolder": 0,
+    "level": 2,
+    "type": "收入"
+  },
+  {
+    "title": "总部拨款收入",
+    "lineNum": 6,
+    "isClassified": 0,
+    "isBolder": 0,
+    "level": 2,
+    "type": "收入"
+  },
+  {
+    "title": "投资收益",
+    "lineNum": 7,
+    "isClassified": 0,
+    "isBolder": 0,
+    "level": 2,
+    "type": "收入"
+  },
+  {
+    "title": "其他收入",
+    "lineNum": 9,
+    "isClassified": 0,
+    "isBolder": 0,
+    "level": 2,
+    "type": "收入"
+  },
+  {
+    "title": "收入合计",
+    "lineNum": 11,
+    "isClassified": 0,
+    "isBolder": 0,
+    "level": 2,
+    "type": "收入"
+  },
+  {
+    "title": "二、费用",
+    "lineNum": -1,
+    "isClassified": 1,
+    "isBolder": 1,
+    "level": 1,
+    "type": "净资产"
+  },
+  {
+    "title": "业务活动成本",
+    "lineNum": 12,
+    "isClassified": 0,
+    "isBolder": 0,
+    "level": 2,
+    "type": "费用"
+  },
+  {
+    "title": "税金及附加",
+    "lineNum": 20,
+    "isClassified": 0,
+    "isBolder": 0,
+    "level": 2,
+    "type": "费用"
+  },
+  {
+    "title": "管理费用",
+    "lineNum": 21,
+    "isClassified": 0,
+    "isBolder": 0,
+    "level": 2,
+    "type": "费用"
+  },
+  {
+    "title": "筹资费用",
+    "lineNum": 24,
+    "isClassified": 0,
+    "isBolder": 0,
+    "level": 2,
+    "type": "费用"
+  },
+  {
+    "title": "资产减值损失",
+    "lineNum": 26,
+    "isClassified": 0,
+    "isBolder": 0,
+    "level": 2,
+    "type": "费用"
+  },
+  {
+    "title": "所得税费用",
+    "lineNum": 27,
+    "isClassified": 0,
+    "isBolder": 0,
+    "level": 2,
+    "type": "费用"
+  },
+  {
+    "title": "其他费用",
+    "lineNum": 28,
+    "isClassified": 0,
+    "isBolder": 0,
+    "level": 2,
+    "type": "费用"
+  },
+  {
+    "title": "费用合计",
+    "lineNum": 35,
+    "isClassified": 0,
+    "isBolder": 0,
+    "level": 2,
+    "type": "费用"
+  },
+  {
+    "title": "三、限定性净资产转为非限定性净资产",
+    "lineNum": 40,
+    "isClassified": 1,
+    "isBolder": 1,
+    "level": 1,
+    "type": "净资产"
+  },
+  {
+    "title": "四、非限定性净资产转为限定性净资产",
+    "lineNum": 41,
+    "isClassified": 1,
+    "isBolder": 1,
+    "level": 1,
+    "type": "净资产"
+  },
+  {
+    "title": "五、以前年度净资产调整",
+    "lineNum": 42,
+    "isClassified": 1,
+    "isBolder": 1,
+    "level": 1,
+    "type": "净资产"
+  },
+  {
+    "title": "六、净资产变动额（若为净资产减少额，以“-”号填列）",
+    "lineNum": 45,
+    "isClassified": 0,
+    "isBolder": 0,
+    "level": 2,
+    "type": "净资产"
+  }
+]
